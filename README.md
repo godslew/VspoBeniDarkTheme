@@ -11,10 +11,30 @@ A custom dark theme plugin for JetBrains IDEs featuring a purple-teal color sche
 
 ## Color Palette
 
-- **Primary**: Rich purple tones for main UI elements
-- **Secondary**: Teal/green accents for highlights and interactive elements
-- **Accent**: Soft pink for special emphasis
-- **Background**: Deep purple backgrounds for reduced eye strain
+### Primary Colors
+- **Main**: `#6842AB` - Rich purple for primary UI elements
+- **Dark**: `#4E3280` - Darker purple for pressed states
+- **Light**: `#8B6BC4` - Lighter purple for hover states
+
+### Secondary Colors
+- **Main**: `#68B39E` - Teal/green for highlights and interactive elements
+- **Dark**: `#4A9180` - Darker teal for search and completion
+- **Light**: `#8FCAB8` - Lighter teal for links and accents
+
+### Accent Colors
+- **Main**: `#EBB4FE` - Soft pink for special emphasis and keywords
+- **Dark**: `#D499EB` - Deeper pink for visited links
+
+### Background Colors
+- **Main**: `#1C1828` - Deep purple base background
+- **Dark**: `#1A1625` - Darker purple for secondary panels
+- **Light**: `#2A2635` - Lighter purple for elevated surfaces
+
+### Additional Colors
+- **Foreground**: `#E8E6ED` - Primary text color
+- **Error**: `#FF5449` - Error states and messages
+- **Warning**: `#F0A732` - Warning indicators
+- **Border**: `#3D3A47` - UI borders and separators
 
 ## Requirements
 
