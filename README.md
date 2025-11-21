@@ -9,6 +9,10 @@ A custom dark theme plugin for JetBrains IDEs featuring a purple-teal color sche
 - **Syntax Highlighting**: Custom editor color scheme optimized for readability
 - **JetBrains Compatible**: Works with IntelliJ IDEA, PyCharm, WebStorm, and other JetBrains IDEs
 
+## Preview
+
+![VspoBeniDarkTheme Screenshot](screenshots/sample.png)
+
 ## Color Palette
 
 ### Primary Colors
