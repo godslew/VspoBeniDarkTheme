@@ -12,29 +12,29 @@ A custom dark theme plugin for JetBrains IDEs featuring a purple-teal color sche
 ## Color Palette
 
 ### Primary Colors
-- **Main**: `#6842AB` - Rich purple for primary UI elements
-- **Dark**: `#4E3280` - Darker purple for pressed states
-- **Light**: `#8B6BC4` - Lighter purple for hover states
+- ![#6842AB](https://img.shields.io/badge/-6842AB-6842AB?style=flat-square) **Main**: `#6842AB` - Rich purple for primary UI elements
+- ![#4E3280](https://img.shields.io/badge/-4E3280-4E3280?style=flat-square) **Dark**: `#4E3280` - Darker purple for pressed states
+- ![#8B6BC4](https://img.shields.io/badge/-8B6BC4-8B6BC4?style=flat-square) **Light**: `#8B6BC4` - Lighter purple for hover states
 
 ### Secondary Colors
-- **Main**: `#68B39E` - Teal/green for highlights and interactive elements
-- **Dark**: `#4A9180` - Darker teal for search and completion
-- **Light**: `#8FCAB8` - Lighter teal for links and accents
+- ![#68B39E](https://img.shields.io/badge/-68B39E-68B39E?style=flat-square) **Main**: `#68B39E` - Teal/green for highlights and interactive elements
+- ![#4A9180](https://img.shields.io/badge/-4A9180-4A9180?style=flat-square) **Dark**: `#4A9180` - Darker teal for search and completion
+- ![#8FCAB8](https://img.shields.io/badge/-8FCAB8-8FCAB8?style=flat-square) **Light**: `#8FCAB8` - Lighter teal for links and accents
 
 ### Accent Colors
-- **Main**: `#EBB4FE` - Soft pink for special emphasis and keywords
-- **Dark**: `#D499EB` - Deeper pink for visited links
+- ![#EBB4FE](https://img.shields.io/badge/-EBB4FE-EBB4FE?style=flat-square) **Main**: `#EBB4FE` - Soft pink for special emphasis and keywords
+- ![#D499EB](https://img.shields.io/badge/-D499EB-D499EB?style=flat-square) **Dark**: `#D499EB` - Deeper pink for visited links
 
 ### Background Colors
-- **Main**: `#1C1828` - Deep purple base background
-- **Dark**: `#1A1625` - Darker purple for secondary panels
-- **Light**: `#2A2635` - Lighter purple for elevated surfaces
+- ![#1C1828](https://img.shields.io/badge/-1C1828-1C1828?style=flat-square) **Main**: `#1C1828` - Deep purple base background
+- ![#1A1625](https://img.shields.io/badge/-1A1625-1A1625?style=flat-square) **Dark**: `#1A1625` - Darker purple for secondary panels
+- ![#2A2635](https://img.shields.io/badge/-2A2635-2A2635?style=flat-square) **Light**: `#2A2635` - Lighter purple for elevated surfaces
 
 ### Additional Colors
-- **Foreground**: `#E8E6ED` - Primary text color
-- **Error**: `#FF5449` - Error states and messages
-- **Warning**: `#F0A732` - Warning indicators
-- **Border**: `#3D3A47` - UI borders and separators
+- ![#E8E6ED](https://img.shields.io/badge/-E8E6ED-E8E6ED?style=flat-square) **Foreground**: `#E8E6ED` - Primary text color
+- ![#FF5449](https://img.shields.io/badge/-FF5449-FF5449?style=flat-square) **Error**: `#FF5449` - Error states and messages
+- ![#F0A732](https://img.shields.io/badge/-F0A732-F0A732?style=flat-square) **Warning**: `#F0A732` - Warning indicators
+- ![#3D3A47](https://img.shields.io/badge/-3D3A47-3D3A47?style=flat-square) **Border**: `#3D3A47` - UI borders and separators
 
 ## Requirements
 
